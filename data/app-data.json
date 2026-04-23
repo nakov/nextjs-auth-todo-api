@@ -1,0 +1,109 @@
+{
+  "users": [
+    {
+      "username": "nakov",
+      "passwordHash": "$2a$10$CQ9keANc3XrPJqyvBowfBOAAmwC9ZqgfktcmCs9FUtir.x4IZ/LBe",
+      "todos": [
+        {
+          "id": "f6965b01-f263-42a9-8fb5-2ed48a2447c8",
+          "title": "Create app",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T15:27:33.230Z"
+        },
+        {
+          "id": "ba018cd0-58f5-4913-a194-646f8845a159",
+          "title": "Create login",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T15:27:39.295Z"
+        },
+        {
+          "id": "bf0afdee-6405-4c47-9db8-a3b532557f1f",
+          "title": "Fix bugs 2",
+          "isCompleted": true,
+          "createdDate": "2026-04-23T15:27:45.594Z"
+        }
+      ]
+    },
+    {
+      "username": "steve.nak",
+      "passwordHash": "$2a$10$TQRsUItPJ4UoBk1nGo1nIulsKCJEPUP5ScP7mIvnfmxRHpnP.Fox6",
+      "todos": [
+        {
+          "id": "76c806e3-201f-4d77-b3ec-fcd25bf19334",
+          "title": "Hello from Steve",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T16:02:27.209Z"
+        },
+        {
+          "id": "716beafc-2aea-48cd-8902-f58495e3baa9",
+          "title": "New todo from the Next.js UI",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T16:03:06.023Z"
+        },
+        {
+          "id": "db5ece90-11a9-4a52-bcfd-e8506f057a55",
+          "title": "Ново TODO",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T16:06:35.306Z"
+        },
+        {
+          "id": "c104079a-b705-4170-870a-e3d21f3170d1",
+          "title": "New TODO from Steve Nak",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T16:28:20.121Z"
+        }
+      ]
+    },
+    {
+      "username": "stefan",
+      "passwordHash": "$2a$10$mPLTFNyuh822MRX6Kss90.i.KiWHR5Sx63cQjE0IChtof3P7KfcSG",
+      "todos": [
+        {
+          "id": "fd00dd34-424b-4b14-9331-4c7f416c466a",
+          "title": "Buy organges",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T15:37:13.567Z"
+        }
+      ]
+    },
+    {
+      "username": "steve",
+      "passwordHash": "$2a$10$zvwgizF9WxH.nWB2lZSfBOiPz0BnuV8XZpyjRPlkMEHKnv3uYzP6e",
+      "todos": []
+    },
+    {
+      "username": "maria",
+      "passwordHash": "$2a$10$jV5yXJLu9L8GClMmxODNYeTlrrkEIfOuihpis5klFxpZe0.EoCoVu",
+      "todos": []
+    },
+    {
+      "username": "mimi",
+      "passwordHash": "$2a$10$l7ctrnchHMHms0k2ASkky..U50KBMa69pgkgGLhsbl4S4.dRpm1Zm",
+      "todos": []
+    },
+    {
+      "username": "didi",
+      "passwordHash": "$2a$10$7uqbBQ/FVEXkYFwWAKpjve/Qb41B92IAevl8mbJQAcX9IUdzG2hNq",
+      "todos": [
+        {
+          "id": "92c5102e-9fc7-4d32-a859-8113a4fdd6d0",
+          "title": "Didi task 1",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T16:27:36.907Z"
+        },
+        {
+          "id": "fcc73802-bb58-4c85-a4a6-9ef7fa3c0956",
+          "title": "Dodi task 2",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T16:27:39.874Z"
+        },
+        {
+          "id": "5ab0d222-18c2-4bf0-98a6-4c61c051f978",
+          "title": "Didi task 3",
+          "isCompleted": false,
+          "createdDate": "2026-04-23T16:27:43.746Z"
+        }
+      ]
+    }
+  ]
+}
